@@ -1,0 +1,20 @@
+.commentName {
+    font-family: "Mozilla Text", sans-serif;;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: normal;
+    color: var(--text-color);
+    margin-left: 15px;
+}
+
+.commentBody {
+    padding-bottom: 15px;
+    max-width: 1250px;
+    margin-left: 10px;
+    margin-top: -10px;
+    color: var(--passive-text-color);
+    font-family: "Mozilla Text", sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    font-style: normal;
+}

@@ -1,0 +1,21 @@
+.light-theme {
+  --bg-color: rgb(162, 210, 255);
+  --card-bg-color: rgba(0, 0, 0, 0.15);
+  --footer-color: rgba(2, 48, 71, 0.776);
+  --text-color: rgb(2, 48, 71);
+  --passive-text-color: rgba(0, 0, 0, 0.6);
+  --primary-color: rgb(2, 48, 71);
+  --secondary-color: rgb(138, 179, 217);
+  --on-card-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark-theme {
+  --bg-color: rgb(61, 68, 80);
+  --card-bg-color: rgb(27, 40, 56);
+  --footer-color: rgb(23, 29, 37);
+  --text-color: rgb(220, 222, 223);
+  --passive-text-color: rgba(220, 222, 223, 0.6);
+  --primary-color: rgb(26, 159, 255);
+  --secondary-color: rgb(27, 40, 56);
+  --on-card-color: rgba(255, 255, 255, 0.05);
+}

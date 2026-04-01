@@ -1,0 +1,42 @@
+.todoCard {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  background-color: var(--card-bg-color);
+  border-radius: 12px;
+  width: 90%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: background-color 0.2s ease;
+}
+
+.todoCard:hover {
+  background-color: var(--on-card-color);
+}
+
+.checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 20px;
+  margin-right: 12px;
+  cursor: pointer;
+  background: var(--passive-text-color);
+  border: none;
+  border-radius: 10px;
+}
+
+.checkbox:checked {
+  background: var(--on-card-color);
+}
+
+.title {
+  font-size: 16px;
+  color: var(--text-color);
+  word-break: break-word;
+}
+
+.completed .title {
+  text-decoration: line-through;
+  color: var(--passive-text-color);
+}

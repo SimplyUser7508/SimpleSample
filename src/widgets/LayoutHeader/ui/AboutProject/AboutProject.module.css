@@ -1,0 +1,13 @@
+.aboutProjectContainer {
+    position: fixed;
+    left: 25; 
+    top: 20;
+    display: inline-block;
+}
+
+.aboutProject {
+    cursor: pointer;
+    font-size: 25px;
+    color: var(--primary-color);
+    font-weight: bold;
+}

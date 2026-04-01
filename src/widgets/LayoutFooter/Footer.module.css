@@ -1,0 +1,11 @@
+.myFooter {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: var(--footer-color);
+    box-shadow: 0 1px 15px rgb(0, 0, 0, 0.7);
+    color: white;
+    font-size: 14px;
+}

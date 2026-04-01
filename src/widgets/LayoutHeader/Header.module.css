@@ -1,0 +1,14 @@
+.myHeader {
+    display: flex;
+    position: fixed;
+    top: 0;
+    align-items: center;
+    padding: 10px;
+    height: 60px;
+    width: 100%;
+    background-color: rgb(23, 29, 37, 0.5);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    color: white;
+}

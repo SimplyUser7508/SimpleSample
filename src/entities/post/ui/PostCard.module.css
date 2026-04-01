@@ -1,0 +1,190 @@
+.postCard {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 15px;
+    background-color: var(--card-bg-color);
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    color: var(--text-color);
+    max-width: 1300px;
+    width: 1300px;
+}
+
+.postContent {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.postContent strong {
+    font-size: 30px;
+}
+
+.postCard:hover {
+    transform: scale(1.007);
+}
+
+.postCard:hover strong {
+    color: var(--primary-color);
+    text-shadow: 0 0 3px rgba(68, 107, 166, 0.5);
+}
+
+.cardButton {
+    display: inline-block;
+    align-items: center;
+}
+
+.postHeader {
+    position: relative;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.postImage {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.buttonRow {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    width: 100%;
+    justify-content: flex-start;
+}
+
+.deleteIcon {
+    color: var(--text-color)
+}
+
+.commentsWrapper {
+    border-radius: 5rem;
+    height: 35px;
+    padding-right: 12px;
+    background-color: var(--on-card-color);
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.commentsWrapper:hover {
+    background-color: rgba(255, 255, 255, 0.102);
+    color: white;
+}
+
+.deleteEditWrapper {
+    border-radius: 5rem;
+    height: 35px;
+    background-color: var(--on-card-color);
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.deleteEditWrapper:hover {
+    background-color: rgba(255, 255, 255, 0.102);
+    color: white;
+}
+
+.iconButton {
+    position: relative;
+    color: var(--text-color);
+}
+
+.label {
+    position: absolute;
+    top: -3px;
+    left: 42px;
+    background: none;
+    color: var(--text-color);
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.postUserLink {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.postUserLink:hover {
+    text-decoration: underline;
+}
+
+.outletContent {
+    overflow-y: hidden;
+    margin-top: 10px;
+}
+
+input {
+    border: 1px solid var(--primary-color);
+    background: var(--on-card-color);
+    height: 30px;
+    border-radius: 15px;
+    color: var(--text-color);
+    font-size: 18px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+textarea {
+    border: 1px solid var(--primary-color);
+    background: var(--on-card-color);
+    height: 30px;
+    width: 500px;
+    border-radius: 15px;
+    color: var(--text-color);
+    font-size: 18px;
+    padding-left: 10px;
+    padding-top: 10px;
+    min-height: 200px;
+    min-width: 400px;
+}
+
+input:focus {
+    outline: none;
+}
+
+textarea:focus {
+    outline: none;
+}
+
+.saveBtn {
+    background: var(--on-card-color);
+    color: var(--text-color);
+}
+
+.saveBtn:disabled {
+    color: var(--passive-text-color);
+}
+
+.saveBtn:hover {
+    text-decoration: none;
+}
+
+.postUserLink {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.postUserLink:hover {
+    text-decoration: underline;
+}
+
+.detailsLink {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    text-decoration: none;
+    max-width: 1300px;
+    color: var(--text-color);
+}

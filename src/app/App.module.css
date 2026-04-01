@@ -1,0 +1,8 @@
+.appContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    background: var(--bg-color);
+    width: 100%;
+}

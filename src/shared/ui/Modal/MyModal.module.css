@@ -1,0 +1,44 @@
+.myModal {
+    position: fixed;
+    top: 85px;
+    left: 5px;
+    background: var(--secondary-color);
+    color: var(--text-color);
+    padding: 1rem;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 777;
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.5s, transform 0.5s
+}
+
+.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+.hidden {
+  opacity: 0;
+  transform: translateX(-40px);
+  pointer-events: none;
+}
+
+.myModalHeader {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.myModalBody {
+    color: var(--text-color);
+}
+.myModalFooter {
+    color: #666;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+hr {
+    border: none;
+    border-top: 1px solid var(--primary-color);
+    margin: 16px 0;
+}
